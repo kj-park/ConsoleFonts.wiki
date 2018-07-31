@@ -15,7 +15,8 @@ install and customize the Console and monospaced Fonts optimized for developers'
 1. Change Console Font to Nanum Gothic Coding or Fira Code.
     >run the following registry file: [Console_TrueTypeFont.reg](https://github.com/kj-park/ConsoleFonts/blob/master/Console_TrueTypeFont.reg)
 
-1. Change User's Console Configuratio: [Current_User_Console.reg](https://github.com/kj-park/ConsoleFonts/blob/master/Current_User_Console.reg)
+1. Change User's Console Configuration
+    >run the following registry file: [Current_User_Console.reg](https://github.com/kj-park/ConsoleFonts/blob/master/Current_User_Console.reg)
 
 
 
