@@ -1,4 +1,3 @@
 
 ***
-
-Created by [kj-park](https://github.com/kj-park)
+Edited by [kj-park](https://github.com/kj-park)
